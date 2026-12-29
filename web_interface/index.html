@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffaf4">
+    <meta name="description" content="Discover loved pantry brands, daily essentials and new favourites, delivered by Noor Foods.">
+    <title>Noor Foods — Fresh picks. Better bites.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=photo-led-products">
+    <script src="app.js?v=photo-led-products" defer></script>
+  </head>
+  <body>
+    <div class="announcement"><span>✳</span> GOOD FOOD, GOOD MOOD <i></i> Complimentary delivery over Rs 5,000 <span>✳</span></div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/" aria-label="Noor Foods home">
+          <img class="brand-mark" src="images/noorfoods-logo.svg" alt="Noor Foods">
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#/">Home</a>
+          <div class="nav-dropdown">
+            <a href="#/categories" class="nav-category">Categories <span aria-hidden="true">⌄</span></a>
+            <div class="category-dropdown" id="category-dropdown" aria-label="Shop categories"></div>
+          </div>
+          <a href="#/products">Products</a>
+          <a href="#/new">New arrivals <span class="new-dot"></span></a>
+          <a href="#/orders">Orders</a>
+        </nav>
+        <div class="header-actions">
+          <a class="icon-link search-jump" href="#/products" aria-label="Browse products">⌕</a>
+          <a class="cart-link" href="#/cart" aria-label="Shopping cart">
+            <span class="cart-icon" aria-hidden="true">♧</span>
+            <span>Cart</span><span id="cart-count" class="cart-count">0</span>
+          </a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+    <main id="app" tabindex="-1">
+      <div class="loading-screen"><span class="loader"></span><p>Setting the table...</p></div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#/" aria-label="Noor Foods home"><img class="brand-mark" src="images/noorfoods-logo-light.svg" alt="Noor Foods"></a>
+          <p>Pantry favourites, thoughtfully picked. Bringing good food and good days a little closer to home.</p>
+        </div>
+        <div class="footer-links">
+          <div><h3>Explore</h3><a href="#/">Home</a><a href="#/products">All products</a><a href="#/categories">Categories</a><a href="#/new">New arrivals</a></div>
+          <div><h3>Your account</h3><a href="#/orders">Order history</a><a href="#/cart">Shopping cart</a></div>
+          <div><h3>We're here</h3><p>Fresh groceries, happier kitchens.</p><a href="mailto:hello@noorfoods.example">hello@noorfoods.example</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Noor Foods. Made for the everyday.</span><span>Good food, closer to home <b>✳</b></span></div>
+    </footer>
+  </body>
+</html>

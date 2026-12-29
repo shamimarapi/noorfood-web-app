@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Crunch — Crunch chocolate biscuits family pack</title>
+<desc id="description">Original Noor Foods product illustration for Crunch Crunch chocolate biscuits family pack.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f8f6"/><stop offset="1" stop-color="#e9e8e4"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(46)"><circle cx="7" cy="8" r="2" fill="#d96f42" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#d96f42" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M330 164q120 22 240 0l-12 367q-108 28-216 0z" fill="#d96f42" stroke="#c8b49f" stroke-width="4"/><path d="M344 320h212v162H344z" fill="#fffaf0" opacity=".94"/><path d="M360 180q90 17 180 0" fill="none" stroke="#fff5e4" stroke-width="5"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#d96f42"/>
+  <g fill="#fff6e8"><circle cx="439" cy="329" r="8"/><circle cx="458" cy="325" r="7"/><circle cx="463" cy="344" r="9"/><circle cx="442" cy="349" r="7"/></g><g fill="#e98f32"><circle cx="439" cy="329" r="2"/><circle cx="458" cy="325" r="2"/><circle cx="463" cy="344" r="2"/><circle cx="442" cy="349" r="2"/></g>
+  <text x="450" y="424" fill="#35241d" font-size="34" font-weight="700">Crunch</text>
+  <text x="450" y="465" fill="#35241d" font-size="23" font-weight="600"><tspan x="450" dy="0">Crunch chocolate</tspan><tspan x="450" dy="31">biscuits family</tspan><tspan x="450" dy="31">pack</tspan></text>
+  <text x="450" y="516" fill="#d96f42" font-size="18" font-weight="700" letter-spacing="2">FAMILY PACK</text>
+</g>
+</svg>

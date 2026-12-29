@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Zaiqa — Zaiqa turmeric powder 200 g</title>
+<desc id="description">Original Noor Foods product illustration for Zaiqa Zaiqa turmeric powder 200 g.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f8f7"/><stop offset="1" stop-color="#eae9e7"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(195)"><circle cx="7" cy="8" r="2" fill="#d29a35" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#d29a35" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M358 150h184l22 48-16 351H352l-16-351z" fill="#d29a35" stroke="#c7bca9" stroke-width="4"/><path d="M346 270h208v210H346z" fill="#fffaf0" opacity=".93"/><path d="M366 175h168" stroke="#fff5e3" stroke-width="5"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#d29a35"/>
+  <g fill="none" stroke="#fff6e8" stroke-linecap="round" stroke-width="3"><path d="M432 352q18-20 36-32m-21 18q-15 1-15-12 13 0 15 12m8-7q0-15 14-16 0 13-14 16m-17 17q-1-13-13-13 0 12 13 13"/></g>
+  <text x="450" y="424" fill="#37281d" font-size="34" font-weight="700">Zaiqa</text>
+  <text x="450" y="465" fill="#37281d" font-size="23" font-weight="600"><tspan x="450" dy="0">Zaiqa turmeric</tspan><tspan x="450" dy="31">powder 200 g</tspan></text>
+  <text x="450" y="516" fill="#d29a35" font-size="18" font-weight="700" letter-spacing="2">200 G</text>
+</g>
+</svg>

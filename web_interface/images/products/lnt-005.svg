@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Noor Select — Noor Select mash daal 1 kg</title>
+<desc id="description">Original Noor Foods product illustration for Noor Select Noor Select mash daal 1 kg.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f8f6"/><stop offset="1" stop-color="#e9e8e4"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(21)"><circle cx="7" cy="8" r="2" fill="#d29a35" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#d29a35" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M325 140h250l34 405H291z" fill="#f3e7d0" stroke="#c9b894" stroke-width="4"/><path d="M325 140h250l9 84H318z" fill="#d29a35"/><path d="M305 410h290l10 135H295z" fill="#fffdf5" opacity=".82"/><path d="M345 158h210" stroke="#fff9e9" stroke-width="5"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#d29a35"/>
+  <g fill="#fff6e8"><ellipse cx="437" cy="333" rx="8" ry="5" transform="rotate(-28 437 333)"/><ellipse cx="454" cy="326" rx="8" ry="5" transform="rotate(21 454 326)"/><ellipse cx="462" cy="343" rx="8" ry="5" transform="rotate(-14 462 343)"/><ellipse cx="441" cy="349" rx="8" ry="5" transform="rotate(15 441 349)"/></g>
+  <text x="450" y="424" fill="#37281d" font-size="34" font-weight="700">Noor Select</text>
+  <text x="450" y="465" fill="#37281d" font-size="23" font-weight="600"><tspan x="450" dy="0">Noor Select mash</tspan><tspan x="450" dy="31">daal 1 kg</tspan></text>
+  <text x="450" y="516" fill="#d29a35" font-size="18" font-weight="700" letter-spacing="2">1 KG</text>
+</g>
+</svg>

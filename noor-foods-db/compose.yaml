@@ -1,0 +1,62 @@
+# Starts the Noor Foods database, API and storefront.
+# The SQL files in db/ run once, the first time the container starts with an
+# empty volume. To start again from scratch: docker compose down -v
+services:
+  db:
+    image: postgres:18
+    container_name: noor-foods-db
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: noor_foods
+    ports:
+      - "5433:5432"
+    volumes:
+      - noor-foods-data:/var/lib/postgresql
+      - ./db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d noor_foods"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  api:
+    build:
+      context: ../noor-foods-api
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@db:5432/noor_foods
+      CORS_ORIGINS: '["http://localhost:5500","http://127.0.0.1:5500"]'
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    command: sh -c "uv run alembic upgrade head && uv run fastapi run src/noor_foods_api/main.py --host 0.0.0.0 --port 8000"
+    healthcheck:
+      test:
+        - CMD
+        - uv
+        - run
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/').read()
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  web:
+    build:
+      context: ../web_interface
+    ports:
+      - "5500:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  noor-foods-data:

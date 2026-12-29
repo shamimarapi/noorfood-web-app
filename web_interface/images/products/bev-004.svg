@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Chashma — Chashma lemon soda 6 x 345 ml</title>
+<desc id="description">Original Noor Foods product illustration for Chashma Chashma lemon soda 6 x 345 ml.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f6f5"/><stop offset="1" stop-color="#e7e7e5"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(44)"><circle cx="7" cy="8" r="2" fill="#bb5543" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#bb5543" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M335 159h230v381H335z" fill="#f4ead8" stroke="#c6b89f" stroke-width="4"/><path d="M335 159h230v75H335z" fill="#bb5543"/><path d="M352 380h196v115H352z" fill="#fffaf0" opacity=".9"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#bb5543"/>
+  <path d="M434 322h32l-3 34h-26z" fill="#fff6e8"/><path d="M437 337h26l-1 16h-24z" fill="#e98f32"/><path d="M442 316h16m-8 0v-7m0 7 6-5" fill="none" stroke="#fff6e8" stroke-width="3" stroke-linecap="round"/>
+  <text x="450" y="424" fill="#35231e" font-size="34" font-weight="700">Chashma</text>
+  <text x="450" y="465" fill="#35231e" font-size="23" font-weight="600"><tspan x="450" dy="0">Chashma lemon soda</tspan><tspan x="450" dy="31">6 x 345 ml</tspan></text>
+  <text x="450" y="516" fill="#bb5543" font-size="18" font-weight="700" letter-spacing="2">6 X 345 ML</text>
+</g>
+</svg>

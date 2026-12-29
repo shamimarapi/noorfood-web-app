@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Safai — Safai dishwashing liquid 500 ml</title>
+<desc id="description">Original Noor Foods product illustration for Safai Safai dishwashing liquid 500 ml.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f5f4"/><stop offset="1" stop-color="#e5e5e3"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(167)"><circle cx="7" cy="8" r="2" fill="#bd7440" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#bd7440" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M380 226h140v45l30 35v230q0 25-26 25H376q-26 0-26-25V306l30-35z" fill="#f5f1e7" stroke="#c7c4b8" stroke-width="4"/><path d="M382 195h136v43H382z" fill="#bd7440"/><path d="M362 364h176v120H362z" fill="#fffdf6" opacity=".9"/><path d="M397 284h106v19H397z" fill="#d8d1c1"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#bd7440"/>
+  <g fill="none" stroke="#fff6e8" stroke-linecap="round" stroke-width="3"><path d="M450 314v42m-21-21h42m-36-15 30 30m0-30-30 30"/><circle cx="450" cy="335" r="5" fill="#fff6e8"/></g>
+  <text x="450" y="424" fill="#33251d" font-size="34" font-weight="700">Safai</text>
+  <text x="450" y="465" fill="#33251d" font-size="23" font-weight="600"><tspan x="450" dy="0">Safai dishwashing</tspan><tspan x="450" dy="31">liquid 500 ml</tspan></text>
+  <text x="450" y="516" fill="#bd7440" font-size="18" font-weight="700" letter-spacing="2">500 ML</text>
+</g>
+</svg>

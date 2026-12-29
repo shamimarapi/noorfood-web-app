@@ -1,0 +1,31 @@
+These sample photos are illustrative, not exact Noor Foods product packaging.
+
+rice-grains.webp
+Title: Free uncooked rice grain mat
+License: CC0 1.0
+Source: https://www.rawpixel.com/image/5922922/photo-image-public-domain-food-free
+Openverse record: https://api.openverse.org/v1/images/a7fd2c78-fdc2-4ce1-9152-397126204b28/?format=json
+
+flour-sacks.webp
+Title: Bags rice, wheat flour, sugar
+Creator: The African Union Mission in Somalia
+License: CC0 1.0
+Source: https://www.rawpixel.com/image/3372788/free-photo-image-bed-cc0-coin
+Openverse record: https://api.openverse.org/v1/images/370bc50c-f565-47b7-bea4-488af0f6b42e/?format=json
+
+sunflower-oil.jpg
+Title: Sunflower-oil
+Creator: www.tOrange.biz
+License: CC BY 2.0
+Source: https://www.flickr.com/photos/117611265@N05/15335298046
+License: https://creativecommons.org/licenses/by/2.0/
+
+Additional category photographs (Unsplash License):
+spices.jpg — https://images.unsplash.com/photo-1596040033229-a9821ebd058d
+lentils.jpg — https://images.unsplash.com/photo-1515543237350-b3eea1ec8082
+tea.jpg — https://images.unsplash.com/photo-1544787219-7f47ccb76574
+dairy.jpg — https://images.unsplash.com/photo-1550583724-b2692b85b150
+snacks.jpg — https://images.unsplash.com/photo-1566478989037-eec170784d0b
+beverages.jpg — https://images.unsplash.com/photo-1544145945-f90425340c7e
+household.jpg — https://images.unsplash.com/photo-1585421514284-efb74c2b69ba
+frozen-food.jpg — https://images.unsplash.com/photo-1490645935967-10de6ba17061

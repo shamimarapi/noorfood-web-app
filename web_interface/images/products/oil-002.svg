@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Mehran Valley — Mehran Valley cooking oil 1 litre</title>
+<desc id="description">Original Noor Foods product illustration for Mehran Valley Mehran Valley cooking oil 1 litre.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f6f5"/><stop offset="1" stop-color="#e7e7e5"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(244)"><circle cx="7" cy="8" r="2" fill="#d96f42" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#d96f42" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M390 172h120v48l39 42v267q0 26-28 26H379q-28 0-28-26V262l39-42z" fill="#f5f0e2" stroke="#c6bdab" stroke-width="4"/><path d="M396 154h108v38H396z" fill="#d96f42"/><path d="M366 358h168v134H366z" fill="#fffdf4" opacity=".86"/><path d="M408 174h84" stroke="#fff6e8" stroke-width="6"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#d96f42"/>
+  <path d="M450 315c-7 12-18 21-18 32a18 18 0 0 0 36 0c0-11-11-20-18-32Z" fill="#fff6e8"/><path d="M441 348q2 8 9 9" fill="none" stroke="#e98f32" stroke-width="3" stroke-linecap="round"/>
+  <text x="450" y="424" fill="#35241d" font-size="34" font-weight="700">Mehran Valley</text>
+  <text x="450" y="465" fill="#35241d" font-size="23" font-weight="600"><tspan x="450" dy="0">Mehran Valley</tspan><tspan x="450" dy="31">cooking oil 1 litre</tspan></text>
+  <text x="450" y="516" fill="#d96f42" font-size="18" font-weight="700" letter-spacing="2">1 LITRE</text>
+</g>
+</svg>

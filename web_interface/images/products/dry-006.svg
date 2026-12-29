@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title description">
+<title id="title">Desi — Desi eggs 12 pack</title>
+<desc id="description">Original Noor Foods product illustration for Desi Desi eggs 12 pack.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f6f5"/><stop offset="1" stop-color="#e7e7e5"/></linearGradient>
+  <linearGradient id="pack" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+  <filter id="shadow" x="-35%" y="-25%" width="170%" height="175%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#21352c" flood-opacity=".17"/></filter>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(189)"><circle cx="7" cy="8" r="2" fill="#d29a35" opacity=".18"/><path d="M20 24q7-11 13-1" fill="none" stroke="#d29a35" stroke-width="2" opacity=".15"/></pattern>
+</defs>
+<rect width="900" height="720" fill="url(#bg)"/>
+<circle cx="450" cy="345" r="310" fill="#fff" opacity=".14"/>
+<ellipse cx="450" cy="613" rx="225" ry="28" fill="#4a3322" opacity=".14"/>
+<g transform="translate(-247.5 -198) scale(1.55)" filter="url(#shadow)">
+<path d="M306 301q0-34 34-34h220q34 0 34 34v214q0 30-30 30H336q-30 0-30-30z" fill="#f4ead4" stroke="#c4b897" stroke-width="4"/><path d="M310 324h280v62H310z" fill="#d29a35"/><path d="M345 412h210v90H345z" fill="#fffaf0" opacity=".88"/><path d="M352 288h196" stroke="#fff9ed" stroke-width="5"/>
+</g>
+<g transform="translate(-247.5 -198) scale(1.55)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <circle cx="450" cy="337" r="43" fill="#d29a35"/>
+  <path d="M450 316c-8 12-20 23-20 35a20 20 0 0 0 40 0c0-12-12-23-20-35Z" fill="#fff6e8"/><path d="M440 350q3 8 10 9" fill="none" stroke="#e98f32" stroke-width="3" stroke-linecap="round"/>
+  <text x="450" y="424" fill="#37281d" font-size="34" font-weight="700">Desi</text>
+  <text x="450" y="465" fill="#37281d" font-size="23" font-weight="600"><tspan x="450" dy="0">Desi eggs 12 pack</tspan></text>
+  <text x="450" y="516" fill="#d29a35" font-size="18" font-weight="700" letter-spacing="2">12 PACK</text>
+</g>
+</svg>
